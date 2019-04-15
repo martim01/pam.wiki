@@ -42,9 +42,9 @@ Make sure there is a line like the below (remove any # prefix)
 
 Add the following lines:
 `pam ALL=NOPASSWD:/sbin/shutdown`
-pam ALL=NOPASSWS:/usr/sbin/ntpd`
-pam ALL=NOPASSWD:/bin/mount`
-pam ALL=NOPASSWD:/bin/umount`
+pam ALL=NOPASSWS:/usr/sbin/ntpd
+pam ALL=NOPASSWD:/bin/mount
+pam ALL=NOPASSWD:/bin/umount
 pam ALL=NOPASSWD:/sbin/service`
 
 ### Set Static multicast route
