@@ -78,7 +78,7 @@ Create soft links
 * `ln –s /home/pam/pam/bin/pam2 /usr/bin/pam2`
 * `ln –s /home/pam/pam/lib /usr/lib/pam2`
 
-Edit **/etc/ld.so.conf.d/pam2.conf  ** 
+Edit **/etc/ld.so.conf.d/pam2.conf** 
 
 Add line 
 
