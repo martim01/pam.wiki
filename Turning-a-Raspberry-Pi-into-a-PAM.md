@@ -7,7 +7,7 @@ This is an initial attempt to document how we have set up our Raspberry Pis to a
 * SmartiPi Touch case
 * Raspberry Pi PSU
 * SDHD Card
-* Latest version of Raspbian
+* Latest version of Raspbian - **Note the instructions below are currently valid for Raspbian based on Stretch, Buster has not yet been tested**
 
 ## Setup instructions
 
