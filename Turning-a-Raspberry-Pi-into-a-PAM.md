@@ -1,5 +1,7 @@
 This is an initial attempt to document how we have set up our Raspberry Pis to act as PAM appliances.
 
+**Note the instructions below should be valid for Raspbian based on Stretch and Buster**
+
 ## List of Parts
 * Raspberry Pi 3 B+
 * HifiBerry digi i/o or HifiBerry DAC+ ADC
@@ -7,7 +9,7 @@ This is an initial attempt to document how we have set up our Raspberry Pis to a
 * SmartiPi Touch case
 * Raspberry Pi PSU
 * SDHD Card
-* Latest version of Raspbian - **Note the instructions below are currently valid for Raspbian based on Stretch, Buster has not yet been tested**
+* Latest version of Raspbian
 
 ## Setup instructions
 
