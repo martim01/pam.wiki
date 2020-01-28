@@ -96,21 +96,17 @@ Save and then type
 ## Extra steps for PTP support
 In order to enable PTP support you need to install **authbind** to allow PAM to access network ports 319 and 320
 
-`
+
+```
 sudo apt-get install authbind
-
 sudo cat /etc/authbind/byport/319
-
 sudo cat /etc/authbind/byport/320
-
 sudo chown pam /etc/authbind/byport/319
-
 sudo chown pam /etc/authbind/byport/320
-
 sudo chmod u+x /etc/authbind/byport/319
-
 sudo chmod u+x /etc/authbind/byport/320
-`
+```
+
 
 ## Set Pi to auto start application
 
