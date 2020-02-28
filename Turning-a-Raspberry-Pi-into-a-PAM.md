@@ -99,8 +99,8 @@ In order to enable PTP support you need to install **authbind** to allow PAM to 
 
 ```
 sudo apt-get install authbind
-sudo cat /etc/authbind/byport/319
-sudo cat /etc/authbind/byport/320
+sudo touch /etc/authbind/byport/319
+sudo touch /etc/authbind/byport/320
 sudo chown pam /etc/authbind/byport/319
 sudo chown pam /etc/authbind/byport/320
 sudo chmod u+x /etc/authbind/byport/319
