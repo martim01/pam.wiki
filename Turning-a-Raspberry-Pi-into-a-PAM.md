@@ -77,8 +77,8 @@ Make a directory **/home/pam/pam/lib** and copy all libs to it keeping their dir
 
 Create soft links 
 
-* `ln –s /home/pam/pam/bin/pam2 /usr/bin/pam2`
-* `ln –s /home/pam/pam/lib /usr/lib/pam2`
+* `ln –s /home/pam/pam/bin/pam2 /usr/local/bin/pam2`
+* `ln –s /home/pam/pam/lib /usr/local/lib/pam2`
 
 Edit **/etc/ld.so.conf.d/pam2.conf** 
 
@@ -90,8 +90,25 @@ Save and then type
 
 `sudo ldconfig`
 
-•	Copy splash.png to /usr/share/plymouth/themes/pix/splash.png
+### Startup options
 
+Stop the text messages and remove the raspberries at startup
+`sudo nano \boot\cmdline.txt`
+Make sure the line contains the following
+`logo.nologo quiet console=tty3 splash`
+
+Remove the rainbow splash
+`sudo nano \boot\config.txt`
+
+Add the line
+`disable_splash=1`
+
+Copy splash.png to /usr/share/plymouth/themes/pix/splash.png
+
+### Stop auto-mounting of USB drives
+`nano /home/pam/.config/pcmanfm/LXDE-pi/pcmanfm.conf`
+
+Change all the settings in the ** [volume] ** section to ** 0 **
 
 ## Extra steps for PTP support
 In order to enable PTP support you need to install **authbind** to allow PAM to access network ports 319 and 320
