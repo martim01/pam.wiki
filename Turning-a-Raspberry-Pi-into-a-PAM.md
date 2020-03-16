@@ -84,7 +84,7 @@ Edit **/etc/ld.so.conf.d/pam2.conf**
 
 Add line 
 
-`/usr/lib/pam2`
+`/usr/local/lib/pam2`
 
 Save and then type
 
@@ -127,7 +127,9 @@ sudo chmod u+x /etc/authbind/byport/320
 
 ## Set Pi to auto start application
 
-Edit **/home/pam/.config/lxsession/LXDE-pi/autostart**
+In Stretch edit **/home/pam/.config/lxsession/LXDE-pi/autostart**
+
+In Buster edit **/etc/xdg/lxsession/LXDE-pi/autostart**
 
 Add line
 
