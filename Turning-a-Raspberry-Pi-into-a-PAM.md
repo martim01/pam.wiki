@@ -103,7 +103,10 @@ Remove the rainbow splash
 Add the line
 `disable_splash=1`
 
-Copy splash.png to /usr/share/plymouth/themes/pix/splash.png
+Copy splash.png to ** /usr/share/plymouth/themes/pix/splash.png **
+
+### Install xterm
+`sudo apt install xterm`
 
 ### Stop auto-mounting of USB drives
 `nano /home/pam/.config/pcmanfm/LXDE-pi/pcmanfm.conf`
