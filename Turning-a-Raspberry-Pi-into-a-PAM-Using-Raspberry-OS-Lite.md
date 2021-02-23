@@ -35,11 +35,11 @@ Make sure file **/etc/dhcpcd/dhcpcd.conf** is in group **netdev**
 `sudo visudo -f /etc/sudoers`
 
 Add the following lines:
-* `pi ALL=NOPASSWD:/sbin/shutdown`
-* `pi ALL=NOPASSWD:/usr/sbin/ntpd`
-* `pi ALL=NOPASSWD:/bin/mount`
-* `pi ALL=NOPASSWD:/bin/umount`
-* `pi ALL=NOPASSWD:/sbin/service`
+```pi ALL=NOPASSWD:/sbin/shutdown
+pi ALL=NOPASSWD:/usr/sbin/ntpd
+pi ALL=NOPASSWD:/bin/mount
+pi ALL=NOPASSWD:/bin/umount
+pi ALL=NOPASSWD:/sbin/service```
 
 ## Set Static multicast route
 Edit **/lib/dhcpcd/dhcpcd-hooks/40-route**
@@ -60,11 +60,11 @@ Install the libraries and build Pam as described in readme.md Don’t install it
 
 Create soft links 
 
-* `ln –s /home/pam/pam/bin/pam2 /usr/local/bin/pam2`
-* `ln –s /home/pam/pam/bin/pam.s /usr/local/bin/pam.sh`
-* `ln –s /home/pam/pam/bin/InitialSetup /usr/local/bin/InitialSetup`
-* `ln –s /home/pam/pam/bin/dosetup /usr/local/bin/dosetup`
-* `ln –s /home/pam/pam/lib /usr/local/lib/pam2`
+```ln –s /home/pam/pam/bin/pam2 /usr/local/bin/pam2
+ln –s /home/pam/pam/bin/pam.s /usr/local/bin/pam.sh
+ln –s /home/pam/pam/bin/InitialSetup /usr/local/bin/InitialSetup
+ln –s /home/pam/pam/bin/dosetup /usr/local/bin/dosetup
+ln –s /home/pam/pam/lib /usr/local/lib/pam2```
 
 Edit **/etc/ld.so.conf.d/pam2.conf** 
 
@@ -78,6 +78,7 @@ Save and then type
 ## Startup options
 
 ### Stop the text messages and remove the raspberries at startup
+
 `sudo nano \boot\cmdline.txt`
 
 Make sure the line contains the following
@@ -86,13 +87,18 @@ Make sure the line contains the following
 
 ### Hide Autologin Text: 
 `sudo nano /etc/systemd/system/getty@tty1.service.d/autologin.conf`
+
 change
+
 `ExecStart=-/sbin/agetty --autologin pi --noclear %I $TERM`
+
 to
+
 `ExecStart=-/sbin/agetty --skip-login --noclear --noissue --login-options "-f pi" %I $TERM`
 
 
 ### Download partition expansion if wanted (if not then don't include init=/usr/lib/raspi-config/init_resize.sh in cmdline.txt)
+
 ```sudo wget -O /etc/init.d/resize2fs_once https://raw.githubusercontent.com/RPi-Distro/pi-gen/master/stage2/01-sys-tweaks/files/resize2fs_once
 sudo chmod +x /etc/init.d/resize2fs_once
 sudo systemctl enable resize2fs_once```
@@ -103,6 +109,7 @@ sudo systemctl enable resize2fs_once```
 sudo apt install --no-install-recommends xserver-xorg x11-xserver-utils xinit openbox xterm
 
 edit /etc/xdg/openbox/autostart to be the following
+
 ```# Disable any form of screen saver / screen blanking / power management
 xset s off
 xset s noblank
