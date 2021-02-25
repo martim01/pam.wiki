@@ -50,6 +50,12 @@ Add line
 `ip route add 224.0.0.0/4 dev eth0`
 
 
+Create a mount point
+
+```
+sudo mkdir /mnt/share
+sudo chown pi /mnt/share
+```
 ## Install application and libraries 
 
 Install the libraries and build Pam as described in readme.md Don’t install it though
@@ -61,11 +67,11 @@ Install the libraries and build Pam as described in readme.md Don’t install it
 
 Create soft links 
 
-```ln –s /home/pam/pam/bin/pam2 /usr/local/bin/pam2
-ln –s /home/pam/pam/bin/pam.s /usr/local/bin/pam.sh
-ln –s /home/pam/pam/bin/InitialSetup /usr/local/bin/InitialSetup
-ln –s /home/pam/pam/bin/dosetup /usr/local/bin/dosetup
-ln –s /home/pam/pam/lib /usr/local/lib/pam2
+```ln –s /home/pi/pam/bin/pam2 /usr/local/bin/pam2
+ln –s /home/pi/pam/bin/pam.s /usr/local/bin/pam.sh
+ln –s /home/pi/pam/bin/InitialSetup /usr/local/bin/InitialSetup
+ln –s /home/pi/pam/bin/dosetup /usr/local/bin/dosetup
+ln –s /home/pi/pam/lib /usr/local/lib/pam2
 ```
 
 Edit **/etc/ld.so.conf.d/pam2.conf** 
