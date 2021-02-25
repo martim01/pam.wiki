@@ -116,7 +116,7 @@ sudo systemctl enable resize2fs_once
 
 ## Install X11 and OpenBox windows manager
 
-sudo apt install --no-install-recommends xserver-xorg x11-xserver-utils xinit openbox xterm
+`sudo apt install --no-install-recommends xserver-xorg x11-xserver-utils xinit openbox xterm`
 
 edit /etc/xdg/openbox/autostart to be the following
 
