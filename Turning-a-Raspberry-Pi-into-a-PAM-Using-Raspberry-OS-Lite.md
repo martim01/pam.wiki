@@ -87,11 +87,11 @@ Save and then type
 
 ### Stop the text messages and remove the raspberries at startup
 
-`sudo nano \boot\cmdline.txt`
+`sudo nano /boot/cmdline.txt`
 
 Make sure the line contains the following
 
-`logo.nologo quiet console=tty3 splash vt.global_cursor_default=0 init=/usr/lib/raspi-config/init_resize.sh`
+`logo.nologo quiet console=tty3 splash vt.global_cursor_default=0 loglevel=0 silent init=/usr/lib/raspi-config/init_resize.sh`
 
 ### Hide Autologin Text: 
 `sudo nano /etc/systemd/system/getty@tty1.service.d/autologin.conf`
@@ -104,6 +104,8 @@ to
 
 `ExecStart=-/sbin/agetty --skip-login --noclear --noissue --login-options "-f pi" %I $TERM`
 
+Get rid of message of the day text on login
+`touch $HOME/.hushlogin
 
 ### Download partition expansion if wanted (if not then don't include init=/usr/lib/raspi-config/init_resize.sh in cmdline.txt)
 
@@ -135,8 +137,10 @@ Edit .bash_profile in pi home directory so content is
 
 
 ### Add a splash screen on boot up
-
-`git clone --depth=1 https://gitlab.com/DarkElvenAngel/initramfs-splash.git`
+```
+sudo apt install git
+git clone --depth=1 https://gitlab.com/DarkElvenAngel/initramfs-splash.git
+```
 
 Follow the instructions in the ReadMe.md file. The PAM splash image lives in the documents directory.
 
@@ -144,7 +148,7 @@ Follow the instructions in the ReadMe.md file. The PAM splash image lives in the
 ## Extra steps for PTP support
 In order to enable PTP support you need to set the system capabilities to allow binding to privileged ports
 
-`sudo setcap +eip cap_net_bind_service /home/pi/pam/pam2`
+`sudo setcap cap_net_bind_service+eip /home/pi/pam/bin/pam2`
 
 
 REBOOT
