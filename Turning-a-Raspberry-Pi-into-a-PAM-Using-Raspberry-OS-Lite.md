@@ -145,10 +145,17 @@ git clone --depth=1 https://gitlab.com/DarkElvenAngel/initramfs-splash.git
 Follow the instructions in the ReadMe.md file. The PAM splash image lives in the documents directory.
 
 
-## Extra steps for PTP support
-In order to enable PTP support you need to set the system capabilities to allow binding to privileged ports
+## Extra steps for PTP, NTP support and time syncing
+In order to enable PTP support you need to set the system capabilities to allow binding to privileged ports and setting of the system clock
 
-`sudo setcap cap_net_bind_service+eip /home/pi/pam/bin/pam2`
+`sudo setcap cap_sys_time,cap_net_bind_service+ep /home/pi/pam/bin/pam2`
+
+You also need to stop the default time service and install chrony
+```
+sudo systemctl disable systemd-timesyncd
+sudo apt install chrony
+```
+
 
 
 REBOOT
