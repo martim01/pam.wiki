@@ -9,9 +9,9 @@ Returns a list of paths available from this API
 **Body:** application/json
 ```yaml
 [
-    settings/, 
-    plugins/, 
-    wav/, 
-    aoip/
+    "settings/", 
+    "plugins/", 
+    "wav/", 
+    "aoip/"
 ]
 ```
