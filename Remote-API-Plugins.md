@@ -9,8 +9,8 @@ Returns a list of plugin types
 **Body:** application/json
 ```yaml
 [
-    monitor/, 
-    test/, 
-    generator/
+    "monitor/", 
+    "test/", 
+    "generator/"
 ]
 ```
