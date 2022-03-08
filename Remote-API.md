@@ -16,17 +16,17 @@ There is a Remote API panel accessible from the Settings page where the user can
 
 ## Endpoints
 
-* [/x-pam](https://github.com/martim01/pam/wiki/Remote-API-Base)
-* [/x-pam/settings](https://github.com/martim01/pam/wiki/Remote-API-Settings)
-* [/x-pam/wav](https://github.com/martim01/pam/wiki/Remote-API-Wav)
-* [/x-pam/wav/[wavfile_name]](https://github.com/martim01/pam/wiki/Remote-API-Wav-name)
-* [/x-pam/aoip](https://github.com/martim01/pam/wiki/Remote-API-AoIP)
-* [/x-pam/plugins](https://github.com/martim01/pam/wiki/Remote-API-Plugins)
-* [/x-pam/plugins/monitor](https://github.com/martim01/pam/wiki/Remote-API-Plugins-Monitor)
-* [/x-pam/plugins/monitor/[plugin_name]](https://github.com/martim01/pam/wiki/Remote-API-Plugins-Monitor-name)
-* [/x-pam/plugins/test](https://github.com/martim01/pam/wiki/Remote-API-Plugins-Test)
-* [/x-pam/plugins/test/[plugin_name]](https://github.com/martim01/pam/wiki/Remote-API-Plugins-Test-name)
-* [/x-pam/plugins/generator](https://github.com/martim01/pam/wiki/Remote-API-Plugins-Generator)
-* [/x-pam/plugins/generator/[plugin_name]](https://github.com/martim01/pam/wiki/Remote-API-Plugins-Generator-name)
+* [/x-pam](https://github.com/martim01/pam/wiki/RemoteAPI-Base)
+* [/x-pam/settings](https://github.com/martim01/pam/wiki/RemoteAPI-Settings)
+* [/x-pam/wav](https://github.com/martim01/pam/wiki/RemoteAPI-Wav)
+* [/x-pam/wav/[wavfile_name]](https://github.com/martim01/pam/wiki/RemoteAPI-Wav-name)
+* [/x-pam/aoip](https://github.com/martim01/pam/wiki/RemoteAPI-AoIP)
+* [/x-pam/plugins](https://github.com/martim01/pam/wiki/RemoteAPI-Plugins)
+* [/x-pam/plugins/monitor](https://github.com/martim01/pam/wiki/RemoteAPI-Plugins-Monitor)
+* [/x-pam/plugins/monitor/[plugin_name]](https://github.com/martim01/pam/wiki/RemoteAPI-Plugins-Monitor-name)
+* [/x-pam/plugins/test](https://github.com/martim01/pam/wiki/RemoteAPI-Plugins-Test)
+* [/x-pam/plugins/test/[plugin_name]](https://github.com/martim01/pam/wiki/RemoteAPI-Plugins-Test-name)
+* [/x-pam/plugins/generator](https://github.com/martim01/pam/wiki/RemoteAPI-Plugins-Generator)
+* [/x-pam/plugins/generator/[plugin_name]](https://github.com/martim01/pam/wiki/RemoteAPI-Plugins-Generator-name)
 
 
