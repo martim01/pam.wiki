@@ -41,7 +41,8 @@ Updates the list of AoIP sources. You can "add" a new source, "delete" an existi
     "SDP" : string, the SDP. Only required if type is "SDP",
     "details" : string the RTSP URL. Only required if type is "RTSP",
     "tags" : [optional array of strings]
-}``` 
+}
+``` 
 `updateObj` is of the form
 ```yaml
 {
@@ -52,10 +53,12 @@ Updates the list of AoIP sources. You can "add" a new source, "delete" an existi
     "SDP" : string - optional, the SDP. Only required if type is "SDP",
     "details" : string - optional, the RTSP URL. Only required if type is "RTSP",
     "tags" : [optional array of strings]
-}``` 
+}
+``` 
 `deleteObj` is of the form
 ```yaml
 {
     "action" : "delete",
     "index" : integer - the unique identifier of the source
-}```
+}
+```
