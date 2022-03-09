@@ -29,4 +29,8 @@ There is a Remote API panel accessible from the Settings page where the user can
 * [/x-pam/plugins/generator](https://github.com/martim01/pam/wiki/Remote-API-Plugins-Generator)
 * [/x-pam/plugins/generator/[plugin_name]](https://github.com/martim01/pam/wiki/Remote-API-Plugins-Generator-name)
 
+## Websocket Endpoints
+* [/x-pam/ws](https://github.com/martim01/pam/wiki/Remote-API-WS-Base)
+* [/x-pam/ws/setting](https://github.com/martim01/pam/wiki/Remote-API-WS-Setting)
+* [/x-pam/ws/plugin](https://github.com/martim01/pam/wiki/Remote-API-WS-Plugin)
 
