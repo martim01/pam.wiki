@@ -20,7 +20,7 @@ There is a Remote API panel accessible from the Settings page where the user can
 * [/x-pam/settings](https://github.com/martim01/pam/wiki/Remote-API-Settings)
 * [/x-pam/wav](https://github.com/martim01/pam/wiki/Remote-API-Wav)
 * [/x-pam/wav/[wavfile_name]](https://github.com/martim01/pam/wiki/Remote-API-Wav-name)
-* [/x-pam/aoip](https://github.com/martim01/pam/wiki/RemoteAPI-AoIP)
+* [/x-pam/aoip](https://github.com/martim01/pam/wiki/Remote-API-AoIP)
 * [/x-pam/plugins](https://github.com/martim01/pam/wiki/Remote-API-Plugins)
 * [/x-pam/plugins/monitor](https://github.com/martim01/pam/wiki/Remote-API-Plugins-Monitor)
 * [/x-pam/plugins/monitor/[plugin_name]](https://github.com/martim01/pam/wiki/Remote-API-Plugins-Monitor-name)
