@@ -432,6 +432,36 @@ The following message is sent as the "data" payload every time a PTP time offset
     }
 }
 ```
+### Radar
+The following message is sent as the "data" payload every time the radar updates
+```yaml
+{
+    "dbfs" : double, the current amplitude in dbFS,
+    "time" : string, the amount of time the radar has been running H:M:S,
+    "radar" : {
+        "x" : double, the "x" position of the radar,
+        "y" : double, the "y" position of the radar
+    },
+    "max" : {
+        "x" : double, the max "x" position of the radar,
+        "y" : double, the max "y" position of the radar
+    }
+}
+```
+### Spectogram
+The following message is sent as the "data" payload every time the spectogram updates
+```yaml
+{
+    "heatmap" : [
+        {
+            "r" : integer the Red component (0-255),
+            "g" : integer the Green component (0-255),
+            "b" : integer the Blue component (0-255)
+        },... (repeated for each pixel of the spectogram)
+    ]
+}
+```
+
 
 
 
